@@ -1,0 +1,38 @@
+Runrove — End User License Agreement
+
+Copyright (c) 2026 Runrove. All rights reserved.
+
+This repository distributes compiled binaries of Runrove ("the Software"). The
+source code is not included in, and is not licensed by, this repository.
+
+1. Preview and free use
+   During the current preview period the Software is offered free of charge for
+   personal, non-commercial evaluation. The provider may change, limit, suspend
+   or end free availability, or any feature, at any time and without notice.
+
+2. License grant
+   You are granted a personal, non-exclusive, non-transferable and revocable
+   license to install and run the Software for your own use. You may not sell,
+   rent, sublicense, or redistribute the Software, nor charge any third party
+   for access to it.
+
+3. Restrictions
+   You may not reverse engineer, decompile, or disassemble the Software, or
+   attempt to derive its source code, except to the extent this restriction is
+   prohibited by applicable law. You may not remove or alter any notices
+   contained in the Software.
+
+4. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+5. Limitation of liability
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+   OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+6. Third-party components
+   The Software includes third-party open-source components, each distributed
+   under its own license; those licenses continue to apply to those components.
