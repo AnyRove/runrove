@@ -6,6 +6,12 @@ from your phone.
 > **Preview.** Free to use for now. The provider may change or end free
 > availability at any time. See [LICENSE](LICENSE) for the full terms.
 
+## Intro
+
+https://github.com/AnyRove/runrove/releases/download/v0.1.58/Runrove-intro.mp4
+
+If the player does not load, [download the intro video](https://github.com/AnyRove/runrove/releases/download/v0.1.58/Runrove-intro.mp4).
+
 ## Download
 
 Latest release: **v0.1.58** — see [Releases](../../releases/latest).
