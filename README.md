@@ -23,6 +23,13 @@ Latest release: **v0.1.58** — see [Releases](../../releases/latest).
 | Windows | `Runrove-Setup-0.1.58.exe` |
 | Android | `Runrove-0.1.58.apk` |
 
+
+## Quick start
+
+1. **Install on your computer** — download the macOS or Windows build above and open it.
+2. **Connect your agents** — install and sign in to a coding agent (Claude, Codex, Kiro, Kimi, Copilot…) on that computer **with your own account**. Your code and agent accounts stay on your machine.
+3. **Pair your phone** — open **Devices** in Runrove and use the one-time code to connect your phone (install the `.apk`, or add it as a web app).
+
 ## Install notes
 
 **macOS** — the app is ad-hoc signed. On first launch macOS may say it "cannot
@@ -49,4 +56,4 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ## Feedback
 
-Open an issue in this repository.
+Send feedback from inside Runrove (replies show in the app), or open an issue in this repository.

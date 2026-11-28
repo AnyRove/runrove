@@ -22,17 +22,24 @@ source code is not included in, and is not licensed by, this repository.
    prohibited by applicable law. You may not remove or alter any notices
    contained in the Software.
 
-4. No warranty
+4. Agents and remote control
+   The Software runs AI coding agents that can read, write and execute code
+   on your machine, and offers optional device pairing and remote desktop
+   control between your own devices. You are responsible for the agents you
+   connect, the credentials you use, and everything the agents and remote
+   features do on your systems. Use these features at your own risk.
+
+5. No warranty
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
    FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
 
-5. Limitation of liability
+6. Limitation of liability
    IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
    DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
    OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
    USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-6. Third-party components
+7. Third-party components
    The Software includes third-party open-source components, each distributed
    under its own license; those licenses continue to apply to those components.
