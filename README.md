@@ -111,6 +111,8 @@ Integration depth differs by agent: some use the agent's official programmatic i
 
 Get the latest build from [**Releases**](../../releases/latest).
 
+> A fresh build is being prepared — installers will be back on the Releases page shortly.
+
 | Platform | File |
 |----------|------|
 | macOS · Apple Silicon | `Runrove-<version>-arm64.dmg` |

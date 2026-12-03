@@ -111,6 +111,8 @@ Claude Code · Codex · Kiro · Cursor · Gemini CLI · GitHub Copilot CLI · Ki
 
 到 [**Releases**](../../releases/latest) 下载最新版本。
 
+> 新版本正在准备中，安装包很快会重新放到 Releases 页面。
+
 | 平台 | 文件 |
 |------|------|
 | macOS · Apple 芯片 | `Runrove-<版本>-arm64.dmg` |
