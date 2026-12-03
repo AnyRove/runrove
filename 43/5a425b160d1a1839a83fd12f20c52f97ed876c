@@ -1,0 +1,21 @@
+README.md
+  s_b05a3149d575f9::t_94093bcb134f3b 1-2,5-57,59,61,63,65-108,112,116-120,125-128,132,138,140,150-161,164
+README.zh-CN.md
+  s_b05a3149d575f9::t_ba3a2defb9166e 1-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "435a425b160d1a1839a83fd12f20c52f97ed876c",
+  "prompts": {},
+  "sessions": {
+    "s_b05a3149d575f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "06c091a1-866f-48dc-83db-fe6eb7047541",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "AnyRove <49192943+AnyRove@users.noreply.github.com>"
+    }
+  }
+}
